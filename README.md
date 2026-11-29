@@ -89,6 +89,19 @@ B.Tech – CSE (Artificial Intelligence and Machine Learning)
 MNR University
 
 **Internship:** Future Interns
+## 📊 Project Output Graphs
+
+### Daily Sales Analysis
+![Daily Sales](outputs/daily%20sales.png)
+
+### Monthly Sales Analysis
+![Monthly Sales](outputs/monthly%20sales.png)
+
+### Year-wise Sales Analysis
+![Year-wise Sales](outputs/year%20wise%20sales.png)
+
+### Promotion Comparison
+![Promotion Comparison](outputs/promotion%20comparison.png)
 
 **Task:** Task 1 – Sales Data Analysis
 
